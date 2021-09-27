@@ -1,4 +1,2 @@
-
-![](https://imgur.com/a/6a9s6OG)
+![](https://i.imgur.com/1WTGE4I.png)
 Welcome to the TowerDefenseMap wiki!
-![Image](https://imgur.com/a/6a9s6OG)
